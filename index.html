@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Mahasiswa Baru - Institut Bakti Nusantara</title>
+    <meta name="description" content="Formulir pendaftaran online mahasiswa baru Institut Bakti Nusantara.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="no-print">
+        <div class="container header-content">
+            <div class="logo-area">
+                <i class="fa-solid fa-graduation-cap logo-icon"></i>
+                <div class="logo-text">
+                    <h1>Institut Bakti Nusantara</h1>
+                    <span>Membangun Generasi Unggul</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="view-beranda" class="view active-view no-print">
+            <div class="hero">
+                <div class="hero-text">
+                    <h2>Penerimaan Mahasiswa Baru <br><span class="highlight">Tahun Akademik 2026/2027</span></h2>
+                    <p>Bergabunglah bersama Institut Bakti Nusantara dan raih masa depan cemerlang Anda. Pendaftaran
+                        kini dibuka secara online untuk seluruh program studi.</p>
+                    <div class="hero-features">
+                        <div class="feature-item"><i class="fa-solid fa-check-circle"></i> Proses Cepat & Mudah</div>
+                        <div class="feature-item"><i class="fa-solid fa-check-circle"></i> Terakreditasi B</div>
+                        <div class="feature-item"><i class="fa-solid fa-check-circle"></i> Fasilitas Lengkap</div>
+                    </div>
+                    <button id="btn-mulai-daftar" class="btn btn-primary btn-large">
+                        <i class="fa-solid fa-user-plus"></i> Daftar Sekarang
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Mahasiswa Institut Bakti Nusantara" class="rounded-img shadow-lg">
+                </div>
+            </div>
+        </section>
+
+        <section id="view-form" class="view hidden no-print">
+            <div class="form-container">
+                <div class="form-header">
+                    <button id="btn-back-home" class="btn-icon" title="Kembali ke Beranda"><i
+                            class="fa-solid fa-arrow-left"></i></button>
+                    <h2>Formulir Pendaftaran</h2>
+                    <p>Silakan isi data diri Anda dengan lengkap dan benar.</p>
+                </div>
+
+                <form id="pmb-form">
+                    <div class="form-section-title">Data Pribadi</div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="namaLengkap">Nama Lengkap *</label>
+                            <input type="text" id="namaLengkap" name="nama" required placeholder="Sesuai ijazah">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nik">Nomor Induk Kependudukan (NIK) *</label>
+                            <input type="text" id="nik" name="nik" required placeholder="16 digit NIK" pattern="\d{16}"
+                                title="Masukkan 16 digit angka NIK">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tempatLahir">Tempat Lahir *</label>
+                            <input type="text" id="tempatLahir" name="tempat_lahir" required
+                                placeholder="Kota kelahiran">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tanggalLahir">Tanggal Lahir *</label>
+                            <input type="date" id="tanggalLahir" name="tanggal_lahir" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="jenisKelamin">Jenis Kelamin *</label>
+                            <select id="jenisKelamin" name="jk" required>
+                                <option value="" disabled selected>Pilih Jenis Kelamin</option>
+                                <option value="Laki-laki">Laki-laki</option>
+                                <option value="Perempuan">Perempuan</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="agama">Agama *</label>
+                            <select id="agama" name="agama" required>
+                                <option value="" disabled selected>Pilih Agama</option>
+                                <option value="Islam">Islam</option>
+                                <option value="Kristen">Kristen</option>
+                                <option value="Katolik">Katolik</option>
+                                <option value="Hindu">Hindu</option>
+                                <option value="Buddha">Buddha</option>
+                                <option value="Konghucu">Konghucu</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alamat">Alamat Lengkap *</label>
+                        <textarea id="alamat" name="alamat" rows="3" required
+                            placeholder="Jl. Nama Jalan, RT/RW, Kelurahan, Kecamatan, Kota"></textarea>
+                    </div>
+
+                    <div class="form-section-title">Informasi Kontak & Pendidikan</div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="noHp">No. Handphone / WhatsApp *</label>
+                            <input type="tel" id="noHp" name="hp" required placeholder="Contoh: 081234567890">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Alamat Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="asalSekolah">Asal Sekolah (SMA/SMK/MA) *</label>
+                            <input type="text" id="asalSekolah" name="sekolah" required
+                                placeholder="Contoh: SMAN 1 Jakarta">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tahunLulus">Tahun Lulus *</label>
+                            <input type="number" id="tahunLulus" name="tahun_lulus" required min="2000" max="2026"
+                                placeholder="Contoh: 2024">
+                        </div>
+                    </div>
+
+                    <div class="form-section-title">Pilihan Program Studi</div>
+                    <div class="form-group">
+                        <label for="jurusan">Pilih Jurusan/Program Studi *</label>
+                        <select id="jurusan" name="jurusan" required>
+                            <option value="" disabled selected>Pilih Program Studi</option>
+                            <optgroup label="Fakultas Ilmu Komputer">
+                                <option value="S1 Teknik Informatika">S1 Teknik Informatika</option>
+                                <option value="S1 Sistem Informasi">S1 Sistem Informasi</option>
+                                <option value="D3 Manajemen Informatika">D3 Manajemen Informatika</option>
+                            </optgroup>
+                            <optgroup label="Fakultas Ekonomi & Bisnis">
+                                <option value="S1 Manajemen">S1 Manajemen</option>
+                                <option value="S1 Akuntansi">S1 Akuntansi</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" id="btn-submit" class="btn btn-primary btn-block">
+                            Kirim Pendaftaran
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="view-sukses" class="view hidden printable-area">
+            <div class="success-card">
+                <div class="print-header hidden-on-screen">
+                    <h1>Institut Bakti Nusantara</h1>
+                    <p>Bukti Pendaftaran Mahasiswa Baru</p>
+                </div>
+
+                <div class="success-icon no-print">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h2 class="no-print">Pendaftaran Berhasil!</h2>
+                <p class="no-print">Terima kasih, data pendaftaran Anda telah tersimpan di sistem kami.</p>
+
+                <div class="registration-details">
+                    <div class="detail-row">
+                        <span class="detail-label">Nomor Pendaftaran:</span>
+                        <span class="detail-value highlight-number" id="res-nopendaftaran">-</span>
+                    </div>
+                    <hr>
+                    <div class="detail-row">
+                        <span class="detail-label">Nama Lengkap:</span>
+                        <span class="detail-value" id="res-nama">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">NIK:</span>
+                        <span class="detail-value" id="res-nik">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">TTL:</span>
+                        <span class="detail-value" id="res-ttl">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Jenis Kelamin:</span>
+                        <span class="detail-value" id="res-jk">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Agama:</span>
+                        <span class="detail-value" id="res-agama">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Alamat:</span>
+                        <span class="detail-value" id="res-alamat">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Kontak (HP/Email):</span>
+                        <span class="detail-value" id="res-kontak">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Jurusan Pilihan:</span>
+                        <span class="detail-value" id="res-jurusan">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Asal Sekolah:</span>
+                        <span class="detail-value" id="res-sekolah">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Tahun Lulus:</span>
+                        <span class="detail-value" id="res-tahunlulus">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Waktu Pendaftaran:</span>
+                        <span class="detail-value" id="res-tanggal">-</span>
+                    </div>
+                </div>
+
+                <div class="print-footer hidden-on-screen">
+                    <p>Harap simpan bukti pendaftaran ini untuk keperluan daftar ulang.</p>
+                </div>
+
+                <div class="success-actions no-print">
+                    <button id="btn-cetak" class="btn btn-secondary">
+                        <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+                    </button>
+                    <button id="btn-kembali-awal" class="btn btn-outline">
+                        Kembali ke Beranda
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="loading-overlay" class="hidden no-print">
+        <div class="spinner"></div>
+        <p>Menyimpan data...</p>
+    </div>
+
+    <footer class="no-print">
+        <div class="container text-center">
+            <p>&copy; 2026 Institut Bakti Nusantara. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
